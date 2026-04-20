@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:modelhandling/screen/student_screen%20(2).dart';
+import 'package:modelhandling/views/chat_screen.dart';
 import 'package:modelhandling/views/login_screen.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
@@ -19,9 +20,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home: LoginPage(),
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple)),
+      home: ChatPage(username: "user2"),
     );
   }
 }
